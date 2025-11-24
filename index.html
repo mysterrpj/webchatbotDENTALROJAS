@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Centro Odontológico Dental Rojas - Servicios dentales de calidad en Lima, Perú con el Dr. Cynton W. Rojas Rivera">
+    <meta name="keywords" content="odontología, dentista, lima, implantes, ortodoncia, blanqueamiento">
+    <meta name="author" content="Dr. Cynton W. Rojas Rivera">
+    <meta property="og:title" content="Centro Odontológico Dental Rojas">
+    <meta property="og:description" content="Servicios dentales profesionales en Lima, Perú">
+    <meta property="og:image" content="./assets/images/hero-bg.jpg">
+    <meta property="og:url" content="https://dentalrojas.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>Centro Odontológico Dental Rojas | Dentista en Lima</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' font-weight='bold' fill='%234ECDC4'>🦷</text></svg>">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">
+                    <i class="fas fa-tooth"></i>
+                    <span>Dental Rojas</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio" class="smooth-scroll">Inicio</a></li>
+                    <li><a href="#doctor" class="smooth-scroll">Sobre el Dr.</a></li>
+                    <li><a href="#servicios" class="smooth-scroll">Servicios</a></li>
+                    <li><a href="#horarios" class="smooth-scroll">Horarios</a></li>
+                    <li><a href="#testimonios" class="smooth-scroll">Testimonios</a></li>
+                    <li><a href="#contacto" class="smooth-scroll">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background" style="background-image: url('https://images.unsplash.com/photo-1555253541-a6d0b7f9e91e?w=1200&h=600&fit=crop');">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Tu Sonrisa es Nuestra Prioridad</h1>
+            <p class="hero-subtitle animate-fade-in-delay">Dr. Cynton W. Rojas Rivera - Cirujano Dentista Especializado</p>
+            <button class="btn btn-primary btn-large" id="agendarBtn">
+                <i class="fas fa-calendar-check"></i> Agendar Cita
+            </button>
+        </div>
+    </section>
+
+    <!-- Sobre el Doctor -->
+    <section id="doctor" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1537368310025-700d6d96d464?w=400&h=400&fit=crop" alt="Dr. Cynton W. Rojas Rivera" class="doctor-photo">
+                    <div class="experience-badge">
+                        <span class="experience-number">15+</span>
+                        <span class="experience-text">Años de Experiencia</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2>Conoce al Dr. Cynton W. Rojas Rivera</h2>
+                    <p class="subtitle">Cirujano Dentista - Especialista en Rehabilitación Oral</p>
+                    <p>Con más de 15 años de experiencia en el campo de la odontología, el Dr. Rojas se dedica a brindar atención dental de excelencia a cada paciente. Su compromiso con la calidad y la innovación en tratamientos dentales lo ha convertido en un referente de confianza en Lima.</p>
+
+                    <div class="credentials">
+                        <div class="credential-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Especialista en Rehabilitación Oral</span>
+                        </div>
+                        <div class="credential-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Implantólogo Certificado</span>
+                        </div>
+                        <div class="credential-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Experto en Estética Dental</span>
+                        </div>
+                        <div class="credential-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Formación Continua Internacional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por qué Elegirnos -->
+    <section class="why-us-section">
+        <div class="container">
+            <h2 class="section-title">¿Por Qué Elegirnos?</h2>
+            <div class="why-us-grid">
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Experiencia Profesional</h3>
+                    <p>Más de 15 años de trayectoria en odontología general y especializada</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3>Tecnología Moderna</h3>
+                    <p>Equipos de última generación para diagnósticos precisos y tratamientos efectivos</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Atención Personalizada</h3>
+                    <p>Cada paciente recibe un plan de tratamiento diseñado específicamente para sus necesidades</p>
+                </div>
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Horarios Flexibles</h3>
+                    <p>Disponibilidad de lunes a sábado, y domingos con cita previa para tu conveniencia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="services-section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <p class="section-subtitle">Tratamientos dentales de calidad para toda la familia</p>
+
+            <div class="services-grid">
+                <div class="service-card" data-service="rehabilitacion">
+                    <div class="service-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3>Rehabilitación Oral</h3>
+                    <p>Restauración completa de tu sonrisa con tratamientos integrales que combinan estética y funcionalidad.</p>
+                    <a href="#" class="service-link">Conocer más <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card" data-service="ortodoncia">
+                    <div class="service-icon">
+                        <i class="fas fa-align-center"></i>
+                    </div>
+                    <h3>Ortodoncia Fija</h3>
+                    <p>Alineamiento perfecto de tus dientes con brackets de última generación y técnicas probadas.</p>
+                    <a href="#" class="service-link">Conocer más <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card" data-service="blanqueamiento">
+                    <div class="service-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Blanqueamiento</h3>
+                    <p>Sonrisa más blanca y radiante con nuestros tratamientos profesionales de blanqueamiento avanzado.</p>
+                    <a href="#" class="service-link">Conocer más <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card" data-service="endodoncia">
+                    <div class="service-icon">
+                        <i class="fas fa-syringe"></i>
+                    </div>
+                    <h3>Endodoncia</h3>
+                    <p>Tratamiento de conductos radiculares con tecnología de punta para preservar tus dientes naturales.</p>
+                    <a href="#" class="service-link">Conocer más <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card" data-service="periodoncia">
+                    <div class="service-icon">
+                        <i class="fas fa-gums"></i>
+                    </div>
+                    <h3>Periodoncia</h3>
+                    <p>Tratamiento especializado de encías y estructura ósea para una sonrisa saludable y duradera.</p>
+                    <a href="#" class="service-link">Conocer más <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card" data-service="implantes">
+                    <div class="service-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>Implantes Dentales</h3>
+                    <p>Reemplazo de dientes con implantes de titanio que ofrecen durabilidad y naturalidad incomparables.</p>
+                    <a href="#" class="service-link">Conocer más <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card" data-service="radiografia">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>RX Periapical</h3>
+                    <p>Radiografías de precisión para diagnósticos exactos y seguimiento detallado de tus tratamientos.</p>
+                    <a href="#" class="service-link">Conocer más <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horarios de Atención -->
+    <section id="horarios" class="schedule-section">
+        <div class="container">
+            <h2 class="section-title">Horarios de Atención</h2>
+
+            <div class="schedule-container">
+                <div class="schedule-card">
+                    <div class="schedule-day">
+                        <i class="fas fa-calendar-days"></i>
+                        <h3>Lunes a Viernes</h3>
+                    </div>
+                    <div class="schedule-hours">
+                        <div class="hour-slot">
+                            <i class="fas fa-clock"></i>
+                            <span>8:00 AM - 12:00 PM</span>
+                        </div>
+                        <div class="hour-slot">
+                            <i class="fas fa-clock"></i>
+                            <span>3:00 PM - 8:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-card">
+                    <div class="schedule-day">
+                        <i class="fas fa-calendar-days"></i>
+                        <h3>Sábado</h3>
+                    </div>
+                    <div class="schedule-hours">
+                        <div class="hour-slot">
+                            <i class="fas fa-clock"></i>
+                            <span>8:00 AM - 12:00 PM</span>
+                        </div>
+                        <div class="hour-slot">
+                            <i class="fas fa-clock"></i>
+                            <span>3:00 PM - 8:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-card special">
+                    <div class="schedule-day">
+                        <i class="fas fa-calendar-check"></i>
+                        <h3>Domingos</h3>
+                    </div>
+                    <div class="schedule-hours">
+                        <div class="hour-slot special-slot">
+                            <i class="fas fa-phone"></i>
+                            <span>Con cita previa</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="schedule-contact">
+                <p><i class="fas fa-map-marker-alt"></i> Lima, Perú</p>
+                <p><i class="fas fa-phone"></i> 925 513 360</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Testimonios de Nuestros Pacientes</h2>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"El Dr. Rojas es un profesional extraordinario. Mi experiencia fue excelente, desde la recepción hasta el tratamiento. Muy recomendado."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JM</div>
+                        <div class="author-info">
+                            <p class="author-name">Juan Méndez</p>
+                            <p class="author-title">Implantes Dentales</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Realizarme el blanqueamiento fue la mejor decisión. Los resultados fueron increíbles y ahora tengo una sonrisa de la que estoy muy orgullosa."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MC</div>
+                        <div class="author-info">
+                            <p class="author-name">María Carrillo</p>
+                            <p class="author-title">Blanqueamiento Dental</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"La ortodoncia con el Dr. Rojas fue un proceso cómodo y seguro. Su equipo es muy profesional y atento. Totalmente satisfecho."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">CR</div>
+                        <div class="author-info">
+                            <p class="author-name">Carlos Ruiz</p>
+                            <p class="author-title">Ortodoncia Fija</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Ubicación</h4>
+                            <p>Lima, Perú</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Teléfono</h4>
+                            <p><a href="tel:925513360">925 513 360</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/51925513360?text=Hola,%20quisiera%20agendar%20una%20cita" target="_blank">925 513 360</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Horarios</h4>
+                            <p>Lun - Sab: 8:00 AM - 12:00 PM, 3:00 PM - 8:00 PM<br>Dom: Cita previa</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="nombre" placeholder="Tu Nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Tu Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="telefono" placeholder="Tu Teléfono">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="mensaje" placeholder="Tu Mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Centro Odontológico Dental Rojas</h4>
+                    <p>Dr. Cynton W. Rojas Rivera - Cirujano Dentista</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Centro Odontológico Dental Rojas. Todos los derechos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Política de Privacidad</a>
+                    <span>•</span>
+                    <a href="#">Términos de Servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/51925513360?text=Hola,%20quisiera%20agendar%20una%20cita" target="_blank" class="whatsapp-button" id="whatsappBtn" title="¡Escríbenos por WhatsApp!">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">¡Escríbenos por WhatsApp!</span>
+    </a>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <div class="chatbot-title">
+                <i class="fas fa-comments"></i>
+                <span>Asistente Virtual</span>
+            </div>
+            <button class="chatbot-close" id="chatbotClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages"></div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Escribe tu pregunta...">
+            <button id="chatbotSend">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Chatbot Toggle Button -->
+    <button class="chatbot-toggle" id="chatbotToggle" title="Abrir asistente">
+        <i class="fas fa-comments"></i>
+        <span class="notification-badge">1</span>
+    </button>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTopBtn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="./js/scripts.js"></script>
+</body>
+</html>
